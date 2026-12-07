@@ -1,0 +1,7 @@
+{
+  "package": "databricks-unity-mcp",
+  "target": "Databricks Unity Catalog & SQL Warehouse MCP Server",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "46efe3"
+}
